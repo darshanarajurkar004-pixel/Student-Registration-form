@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Registration Form</title>
+    </head>
+    <body>
+
+        <h2>Registration Form</h2>
+        <form>
+            Full Name:
+            <input type="text" name="fullname" placeholder="Enter Full Name" required>
+            <br><br>
+
+            Email Address:
+            <input type="email" name="email" placeholder="Enter Email Address" required>
+            <br><br>
+
+             Mobile Number:
+            <input type="tel" name="mobile" placeholder="Enter Mobile Number" required>
+            <br><br>
+
+            Date of Birth:
+            <input type="date" name="dob" required>
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="male" required> Male
+            <input type="radio" name="gender" value="female" required> Female
+            <input type="radio" name="gender" value="other" required> Other
+            <br><br>
+
+            Address:
+            <textarea name="address" rows="3" cols="30"></textarea>
+            <br><br>
+
+            City:
+             <input type="text" name="city" placeholder="Enter City">
+            <br><br>
+
+            State:
+            <select name="state">
+                <option value="">Select State</option></option>
+                <option>Maharashtra</option>
+                 <option>Goa</option>
+                  <option>Rajasthan</option>
+                   <option>Madhya Pradesh</option>
+                    <option>Gujarat</option>
+            </select>
+            <br><br>
+
+            Username:
+            <input type="text" name="username" placeholder="Enter Uername" required>
+            <br><br>
+
+            Password:
+            <input type="password" name="password" placeholder="Enter Password" required>
+            <br><br>
+
+            Confirm Password:
+            <input type="password" name="confirmpassword" placeholder="Confirm Password" required>
+            <br><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </body>
+</html>
